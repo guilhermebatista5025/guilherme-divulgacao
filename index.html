@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Links | Guilherme Batista</title>
+    <link rel="shortcut icon" href="img/projetos/portfólio.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="page">
+        <div id="main-view">
+            <div class="profile animate delay-1">
+                <div class="avatar-wrap">
+                    <img src="img/cards/foto-principal.jpeg" alt="Guilherme Batista">
+                </div>
+                <h1>Guilherme Batista</h1>
+                <p class="subtitle">Desenvolvedor Web Full Stack</p>
+                <p class="description">Transformando ideias em experiências digitais</p>
+
+                <div class="badge-row">
+                    <span class="badge b1">React</span>
+                    <span class="badge b2">Node.js</span>
+                    <span class="badge b3">UI/UX</span>
+                </div>
+            </div>
+
+            <span class="section-label animate delay-2">O que posso fazer por você?</span>
+
+            <div class="cards animate delay-3">
+                <div class="card c-purple" onclick="openForm('site')">
+                    <img src="img/cards/card-1.jpeg" class="card-person" alt="Foto">
+                    <div class="card-content">
+                        <div class="card-icon">🌐</div>
+                        <div class="card-title">Site / Landing Page</div>
+                        <div class="card-sub">Presença online profissional</div>
+                        <button class="card-button">SAIBA MAIS</button>
+                    </div>
+                </div>
+
+                <div class="card c-pink" onclick="openForm('ecommerce')">
+                    <img src="img/cards/card-2.jpeg" class="card-person" alt="Foto">
+                    <div class="card-content">
+                        <div class="card-icon">🛒</div>
+                        <div class="card-title">E-commerce</div>
+                        <div class="card-sub">Loja virtual completa</div>
+                        <button class="card-button">SAIBA MAIS</button>
+                    </div>
+                </div>
+
+                <div class="card c-teal" onclick="openForm('sistema')">
+                    <img src="img/cards/card-3.jpeg" class="card-person" alt="Foto">
+                    <div class="card-content">
+                        <div class="card-icon">⚙️</div>
+                        <div class="card-title">Sistema Web</div>
+                        <div class="card-sub">App ou painel personalizado</div>
+                        <button class="card-button">SAIBA MAIS</button>
+                    </div>
+                </div>
+
+                <div class="card c-amber" onclick="openForm('manutencao')">
+                    <img src="img/cards/card-4.jpeg" class="card-person" alt="Foto">
+                    <div class="card-content">
+                        <div class="card-icon">🔧</div>
+                        <div class="card-title">Manutenção</div>
+                        <div class="card-sub">Suporte e melhorias</div>
+                        <button class="card-button">SAIBA MAIS</button>
+                    </div>
+                </div>
+
+                <div class="card c-purple" onclick="openForm('outro')">
+                    <img src="img/cards/card-5.jpg" class="card-person" alt="Foto">
+                    <div class="card-content">
+                        <div class="card-icon">💡</div>
+                        <div class="card-title">Tenho uma ideia</div>
+                        <div class="card-sub">Me conta o que você precisa</div>
+                        <button class="card-button">SAIBA MAIS</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile animate delay-1">
+                <button class="view-projects-btn" onclick="openProjects()">VER PROJETOS</button>
+            </div>
+
+            <div class="social-row animate delay-4">
+                <a href="https://wa.me/qr/G6O7NTRYQ3F6L1" class="social-btn">Whatsapp</a>
+                <a href="https://github.com/guilhermebatista5025" class="social-btn">GitHub</a>
+                <a href="https://www.linkedin.com/in/guilherme-batista-de-oliveira-823a833b4/"
+                    class="social-btn">LinkedIn</a>
+            </div>
+        </div>
+
+        <div id="projects-view" style="display: none;">
+            <div class="form-header">
+                <button class="back-btn" onclick="closeProjects()">←</button>
+                <div>
+                    <div class="form-title">Meus Projetos</div>
+                    <div class="form-subtitle">Filtre por categoria</div>
+                </div>
+            </div>
+
+            <div class="form-accent-bar" style="background: var(--accent3);"></div>
+
+            <div class="filter-container">
+                <button class="project-filter active" onclick="filterProjects('todos', this)">Todos</button>
+                <button class="project-filter" onclick="filterProjects('portfolio', this)">Portfólio</button>
+                <button class="project-filter" onclick="filterProjects('landing-page', this)">Landing Page</button>
+                <button class="project-filter" onclick="filterProjects('manutencao', this)">Manutenção</button>
+                <button class="project-filter" onclick="filterProjects('ecommerce', this)">E-commerce</button>
+                <button class="project-filter" onclick="filterProjects('ideia', this)">Tenho uma ideia</button>
+            </div>
+
+            <div class="projects-stack" id="projects-list">
+
+                <a href="https://guilherme-portfolio-plum.vercel.app/" target="_blank" class="p-item"
+                    data-category="portfolio">
+                    <div class="p-thumb">
+                        <img src="img/projetos/portfólio.png">
+                    </div>
+                    <div class="p-info">
+                        <span class="p-category">PORTFÓLIO</span>
+                        <h3>Meu Portfólio</h3>
+                        <p>Integração completa de <br>animação e responsividade.</p>
+                    </div>
+                    <div class="p-icon">↗</div>
+                </a>
+
+                <a href="https://projeto-spotify-frontend-eta.vercel.app/" target="_blank" class="p-item"
+                    data-category="landing-page">
+                    <div class="p-thumb">
+                        <img src="img/projetos/spotify.png">
+                    </div>
+                    <div class="p-info">
+                        <span class="p-category">Landing Page</span>
+                        <h3>Spotify Clone</h3>
+                        <p>Desenvolvimento focado em design, aprimoramento e <br>UI moderna.</p>
+                    </div>
+                    <div class="p-icon">↗</div>
+                </a>
+
+                <a href="https://projeto-netflix-livid.vercel.app/" target="_blank" class="p-item"
+                    data-category="manutencao">
+                    <div class="p-thumb">
+                        <img src="img/projetos/netflix.png">
+                    </div>
+                    <div class="p-info">
+                        <span class="p-category">MANUTENÇÃO</span>
+                        <h3>Netflix Clone</h3>
+                        <p>Modificações em animações e adição de API para imagens de filmes oficiais (TMDB).</p>
+                    </div>
+                    <div class="p-icon">↗</div>
+                </a>
+
+                <a href="https://projeto-restaurante-livid.vercel.app/" target="_blank" class="p-item"
+                    data-category="ecommerce">
+                    <div class="p-thumb">
+                        <img src="img/projetos/food.png">
+                    </div>
+                    <div class="p-info">
+                        <span class="p-category">E-COMMERCE</span>
+                        <h3>Landing page & vendas delivery</h3>
+                        <p>Integração completa de vendas on-line, desde o design ao sistema de vendas delivery.</p>
+                    </div>
+                    <div class="p-icon">↗</div>
+                </a>
+
+                <a href="https://projeto-afiliado-nine.vercel.app/" target="_blank" class="p-item"
+                    data-category="ideia">
+                    <div class="p-thumb">
+                        <img src="img/projetos/veltrix.png">
+                    </div>
+                    <div class="p-info">
+                        <span class="p-category">TENHO UMA IDEIA</span>
+                        <h3>Sistema de Afiliação Apple</h3>
+                        <p>Integração de produtos oficiais Apple em prol de ganho de porcentagem em cima dos produtos.
+                        </p>
+                    </div>
+                    <div class="p-icon">↗</div>
+                </a>
+            </div>
+        </div>
+
+        <div id="form-view">
+            <div id="form-header" class="form-header">
+                <button class="back-btn" onclick="goBack()">←</button>
+                <div>
+                    <div class="form-title" id="form-title">Solicitar Projeto</div>
+                    <div class="form-subtitle" id="form-subtitle">Preencha os dados abaixo</div>
+                </div>
+            </div>
+
+            <div id="form-accent" class="form-accent-bar"></div>
+
+            <div id="form-site" class="form-card" style="display:none">
+                <div class="field-group">
+                    <label>Seu nome</label>
+                    <input type="text" placeholder="Como devo te chamar?">
+                </div>
+                <div class="field-group">
+                    <label>Digite seu Número ou Email</label>
+                    <input type="text" placeholder="Para eu entrar em contato">
+                </div>
+                <div class="divider"></div>
+                <div class="field-group">
+                    <label>Tipo de site</label>
+                    <div class="radio-group">
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Landing Page (apresentação / captação)
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Site institucional (empresa / portfólio)
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Blog / site de conteúdo
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Ainda não sei — quero uma consultoria
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label>Funcionalidades desejadas</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Formulário de contato
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Galeria de fotos/portfólio
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Blog integrado
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Animações avançadas
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Otimização SEO
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label>Prazo aproximado</label>
+                    <select>
+                        <option>Sem pressa — qualidade acima de tudo</option>
+                        <option>1 mês</option>
+                        <option>2 semanas (urgente)</option>
+                        <option>Personalizado — vou detalhar abaixo</option>
+                    </select>
+                </div>
+                <div class="field-group">
+                    <label>Conte mais sobre seu projeto</label>
+                    <textarea placeholder="Segmento, referências, cores preferidas..."></textarea>
+                </div>
+                <button class="submit-btn" style="background:linear-gradient(135deg,#6c63ff,#a78bfa);color:white;"
+                    onclick="submitForm()">Enviar solicitação →</button>
+            </div>
+
+            <div id="form-ecommerce" class="form-card" style="display:none">
+                <div class="field-group">
+                    <label>Seu nome</label>
+                    <input type="text" placeholder="Como devo te chamar?">
+                </div>
+                <div class="field-group">
+                    <label>Digite seu Número ou Email</label>
+                    <input type="text" placeholder="Para eu entrar em contato">
+                </div>
+                <div class="divider"></div>
+                <div class="field-group">
+                    <label>Qual produto/serviço você vende?</label>
+                    <input type="text" placeholder="Ex: roupas femininas, eletrônicos...">
+                </div>
+                <div class="field-group">
+                    <label>Quantidade de produtos no catálogo</label>
+                    <div class="radio-group">
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Até 50 produtos
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>50 – 100 produtos
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>100 – 500 produtos
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Mais de 500 produtos
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label>Recursos necessários</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Gateway de pagamento (Pix)
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Cálculo de frete automatizado
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Painel de gestão de estoque
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Painel de Vendas com Retirada do Estoque
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label>Observações adicionais</label>
+                    <textarea placeholder="Ex: Preciso de integração com transportadora X..."></textarea>
+                </div>
+                <button class="submit-btn" style="background:linear-gradient(135deg,#ff6b9d,#f472b6);color:white;"
+                    onclick="submitForm()">Enviar solicitação →</button>
+            </div>
+
+            <div id="form-sistema" class="form-card" style="display:none">
+                <div class="field-group">
+                    <label>Seu nome / empresa</label>
+                    <input type="text" placeholder="Quem está solicitando?">
+                </div>
+                <div class="field-group">
+                    <label>Digite seu Número ou Email</label>
+                    <input type="text" placeholder="Para eu entrar em contato">
+                </div>
+                <div class="divider"></div>
+                <div class="field-group">
+                    <label>Tipo de sistema</label>
+                    <div class="radio-group">
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Painel Administrativo Personalizado
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Painel de Estoque Personalizado
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>SaaS (Software as a Service)
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Painel de Gerenciamento de Serviços
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label>Descreva o problema principal que o sistema deve resolver</label>
+                    <textarea placeholder="Quanto mais detalhes sobre o fluxo de trabalho, melhor!"></textarea>
+                </div>
+                <div class="field-group">
+                    <label>Terá quantos usuários simultâneos (estimativa)?</label>
+                    <input type="text" placeholder="Ex: 5 funcionários, 100 clientes...">
+                </div>
+                <button class="submit-btn" style="background:linear-gradient(135deg,#00d4aa,#34d399);color:#0a0a0f;"
+                    onclick="submitForm()">Enviar solicitação →</button>
+            </div>
+
+            <div id="form-manutencao" class="form-card" style="display:none">
+                <div class="field-group">
+                    <label>Seu nome</label>
+                    <input type="text" placeholder="Como devo te chamar?">
+                </div>
+                <div class="field-group">
+                    <label>URL do site atual</label>
+                    <input type="text" placeholder="https://www.seusite.com.br">
+                </div>
+                <div class="divider"></div>
+                <div class="field-group">
+                    <label>O que precisa ser feito?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Correção de bugs / erros
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Atualização de conteúdo/imagens
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Melhoria de performance (velocidade)
+                        </div>
+                        <div class="checkbox-item" onclick="toggleCheck(this)">
+                            <div class="check-box"></div>Implementação de nova função
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label>Nível de Urgência</label>
+                    <div class="radio-group">
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Crítico (Site fora do ar / erro grave)
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Importante (Preciso para os próximos dias)
+                        </div>
+                        <div class="radio-item" onclick="selectRadio(this)">
+                            <div class="radio-dot"></div>Normal (Pode ser feito com calma)
+                        </div>
+                    </div>
+                </div>
+                <button class="submit-btn" style="background:linear-gradient(135deg,#ffb347,#fcd34d);color:#1a0a00;"
+                    onclick="submitForm()">Enviar solicitação →</button>
+            </div>
+
+            <div id="form-outro" class="form-card" style="display:none">
+                <div class="field-group">
+                    <label>Seu nome e contato</label>
+                    <input type="text" placeholder="Como te encontro?">
+                </div>
+                <div class="field-group">
+                    <label>Me conta sua ideia livremente</label>
+                    <textarea style="min-height:200px;"
+                        placeholder="Não se preocupe com termos técnicos, apenas descreva o que você imagina!"></textarea>
+                </div>
+                <button class="submit-btn" style="background:linear-gradient(135deg,#6c63ff,#ff6b9d);color:white;"
+                    onclick="submitForm()">Enviar minha ideia →</button>
+            </div>
+
+            <div class="success-screen" id="success-screen">
+                <div class="success-icon" id="success-icon" style="background:rgba(108,99,255,0.15);">✅</div>
+                <h2>Recebi sua solicitação!</h2>
+                <button class="back-home-btn" onclick="goHome()">← Voltar ao início</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
